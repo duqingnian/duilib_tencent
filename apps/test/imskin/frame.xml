@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="600,250" caption="0,0,0,34" roundcorner="0,0" shadow="true">
+   <Font id="0" name="Microsoft YaHei" size="12" bold="false" italic="false" />
+   <VerticalLayout name="background" bkcolor="#FFF5F7FA">
+      <HorizontalLayout height="34" bkcolor="#FF0078d4" padding="0,0,0,0" childpadding="10" childvalign="center">
+         <HorizontalLayout width="200" childpadding="0" childvalign="center" padding="10,0,0,0">
+            <Label name="title" text="标题标题" textcolor="#FFFFFFFF" valign="center" font="0" />
+         </HorizontalLayout>
+         <Control />
+         <HorizontalLayout height="34" width="80" childpadding="8" childvalign="center" padding="0,9,0,0">
+            <Button name="minbtn" width="16" height="16" normalimage="images/min_normal.png" hotimage="images/min_normal.png" pushedimage="images/min_normal.png" />
+            <Button name="maxbtn" width="16" height="16" normalimage="images/max_normal.png" hotimage="images/max_normal.png" pushedimage="images/max_normal.png" />
+            <Button name="maxrestorebtn" width="16" height="16" normalimage="images/restore_normal.png" hotimage="images/restore_normal.png" pushedimage="images/restore_normal.png" visible="false" />
+            <Button name="closebtn" width="16" height="16" normalimage="images/close_normal.png" hotimage="images/close_hover.png" pushedimage="images/close_clicked.png" tooltips="关闭" />
+         </HorizontalLayout>
+      </HorizontalLayout>
+      <VerticalLayout padding="10,10,10,10" childpadding="0">
+         <Edit name="input_edit" height="36" bordercolor="#FF1E88E5" bordersize="1" padding="0,0,0,0" margin="0,0,0,0" font="0" />
+         <VerticalLayout padding="0,10,0,0" childpadding="10" childvalign="center">
+            <Button name="submit_btn" text="显示文本" width="120" height="36" bkcolor="#FF1E88E5" hotbkcolor="#E61A7AD6" pushedbkcolor="#CC145EA3" textcolor="#FFFFFFFF" margin="0,0,0,0" font="0" />
+            <Label name="output_label" bkcolor="#FFa98e74" text="placeholder" font="0" textcolor="#FFffffff" valign="center" margin="0,0,0,0" textpadding="10,10,10,10" />
+         </VerticalLayout>
+      </VerticalLayout>
+   </VerticalLayout>
+</Window>
